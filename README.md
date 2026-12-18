@@ -44,6 +44,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [LangMem](https://github.com/langchain-ai/langmem) - Extracts facts from conversations and uses feedback to refine agent prompts.
 - [Letta](https://github.com/letta-ai/letta) - Keeps agent state and editable memory across conversations.
 - [Mem0](https://github.com/mem0ai/mem0) - Extracts and retrieves user preferences from past interactions to personalize replies.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Shares one cloud memory across Claude Code, Codex, Cursor and other Agents, so preferences, project context and decisions carry over to another Agent, computer or session.
 - [Supermemory](https://github.com/supermemoryai/supermemory) - Indexes documents and conversations so agents can retrieve context through an API.
 
 ## Browser Agents
