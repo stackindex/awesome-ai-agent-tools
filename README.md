@@ -94,6 +94,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - Creates and manages isolated execution environments for agent tasks.
 - [Portkey AI Gateway](https://github.com/Portkey-AI/gateway) - Routes model requests across providers with configurable retries and fallbacks.
 - [SocialMCP](https://getsocialmcp.com/) - Gives agents an MCP server, CLI and REST API for managing a social publishing calendar.
+- [Suno MCP](https://github.com/AceDataCloud/SunoMCP) - Lets an MCP agent generate music or lyrics and retrieve the original job through the metered Ace Data Cloud API.
 
 ## Visual Platforms
 
