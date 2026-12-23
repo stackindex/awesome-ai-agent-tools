@@ -92,6 +92,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Lazyform](https://lazyform.dev/docs/mcp) - Exposes form creation and submission retrieval as MCP tools for coding agents.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Routes requests across model providers and tracks spending through a common API.
 - [Magic Hour MCP](https://magichour.ai/mcp) - Exposes video, image, and audio generation and editing tools to AI agents via a hosted Streamable HTTP MCP server.
+- [MartLLM](https://github.com/AL-Global-Org/martllm) - Quotes the hard maximum cost of one media request, then generates an image, clip, track or voiceover inside that ceiling via MCP.
 - [Modal SDK](https://github.com/modal-labs/modal-client) - Starts cloud sandboxes and invokes deployed functions from application code.
 - [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - Creates and manages isolated execution environments for agent tasks.
 - [Portkey AI Gateway](https://github.com/Portkey-AI/gateway) - Routes model requests across providers with configurable retries and fallbacks.
