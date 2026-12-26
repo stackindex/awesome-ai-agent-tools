@@ -74,6 +74,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [OpenLIT](https://github.com/openlit/openlit) - Shows tool calls, model requests and their costs in OpenTelemetry traces.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - Adds OpenTelemetry instrumentation to model clients and agent frameworks.
 - [Weave](https://github.com/wandb/weave) - Groups traces into conversations and turns so developers can inspect each tool call.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) - Provides connectors and examples for measuring AI agent and workflow outputs, with measurement records available for later review.
 
 ## Orchestration
 
